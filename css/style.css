@@ -1,0 +1,172 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.nav-item a:focus {
+    border: 1px solid rgba(255, 63, 63, 0.753);
+    border-radius: 5px;
+}
+
+.navbar-collapse form input.form-control:focus {
+    border-color: transparent;
+    box-shadow: 0px 0px 3px 2px rgb(163, 163, 163);
+}
+
+.social-icons a:hover {
+    opacity: 0.7;
+}
+
+.accordion .accordion-button:focus{
+    border-color: transparent;
+    box-shadow: 0px 0px 3px 2px transparent;
+    color: rgb(95, 95, 95);
+}
+
+.accordion-button::after {
+    filter: grayscale(100%) brightness(70%)
+}
+
+.copied-badge {
+    opacity: 0;
+}
+
+.copied-badge.show {
+    opacity: 1;
+}
+
+.bg-img {
+    background-image: url("../images/bg.png");
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.bg-img-md {
+    background-image: url("../images/bg-md.png");
+}
+
+.bg-img-sm {
+    background-image: url("../images/bg-sm.png");
+}
+
+.bg-img-xs {
+    background-image: url("../images/bg-xs.png");
+}
+
+.popular-card {
+    position: relative;
+}
+
+.popular-card::before {
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    right: 0;
+    bottom: 0;
+    background: #1d1d1d1a;
+    opacity: 0;
+    transition: all 0.8s ease;
+    z-index: 1;
+}
+
+.popular-card:hover::before {
+    height: 100%;
+    width: 100%;
+    opacity: 1;
+}
+
+.popular-card::after {
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    left: 0;
+    top: 0;
+    background: #1d1d1d1a;
+    opacity: 0;
+    transition: all 0.8s ease;
+    z-index: 1;
+}
+
+.popular-card:hover::after {
+    height: 100%;
+    width: 100%;
+    opacity: 1;
+}
+
+.custom-card {
+    height:  270px !important;
+    transition: transform 0.7s ease;
+    cursor: pointer;
+}
+
+.custom-card:hover {
+    transform: scale(0.9);
+}
+
+.clip-slant {
+    overflow: hidden;
+    position: relative;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 15% 100%);
+    transition: transform 0.4s ease-in-out;
+}
+
+.special-image1 {
+    background-image: url(../images/news1.png);
+}
+
+.special-image {
+    width: 100%;
+    height: 100%;
+    min-height: 250px;
+    background-position: center;
+    background-size: cover;
+    transition: transform 0.5s ease-in-out;
+}
+
+.card-news:hover .special-image {
+    transform: scale(1.1,1.1);
+    transition: transform 0.5s ease-in-out;
+}
+
+.clip-rect {
+    overflow: hidden;
+    position: relative;
+    height: 330px;
+}
+
+.clip-slant2 {
+    overflow: hidden;
+    position: relative;
+    clip-path: polygon(0 0, 100% 0, 85% 100%, 0 100%);
+    transition: transform 0.4s ease-in-out;
+}
+
+.special-image2 {
+    background-image: url(../images/news2.png);
+}
+
+.special-image3 {
+    background-image: url(../images/news3.png);
+}
+
+.special-image4 {
+    background-image: url(../images/news4.png);
+}
+
+.special-btn:hover {
+    background-color: rgb(165, 165, 165) !important;
+    border: none !important;
+}
+
+.card-icons {
+    transition: transform 0.5s ease-in-out;
+    cursor: pointer;
+}
+
+.card-icons:hover {
+    transform: scale(1.03);
+    transition: transform 0.5s ease-in-out;
+}

@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveX</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-black p-2 fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand fs-3 fw-bolder border-end border-white border-opacity-50 border-2 py-0 px-3 text-white" href="#">
+                    <img src="images/logo.png" alt="" style = "height: 50px;"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About Us</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Menu
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="#">Audi</a></li>
+                                <li><a class="dropdown-item" href="#">BMW</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Chevrolet</a></li>
+                                <li><a class="dropdown-item" href="#">Mercedes</a></li>
+                                <li><a class="dropdown-item" href="#">Range Rover</a></li>
+                                <li><a class="dropdown-item" href="#">More...</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" tabindex="-1" aria-disabled="true">About Us</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex">
+                        <input class="form-control me-2 pe-4" type="search" placeholder="Search" aria-label="Search" style = "background-color: rgba(0, 0, 0, 0.836); color: rgba(255, 255, 255, 0.911);">
+                        <button type="button" class="btn btn-light me-2 px-3">Search</button>
+                        <button type="button" class="btn btn-outline-light px-3" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal">Login</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h4 class="modal-title" id="exampleModalLabel">Log in</h4>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="mb-3">
+                            <label for="recipient-name" class="col-form-label">Email address:</label>
+                            <input type="text" placeholder="Enter Your Email" class="form-control" id="recipient-name">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message-text" class="col-form-label">Password:</label>
+                            <input type="password" placeholder="****" class="form-control" id="recipient-name">
+                        </div>
+                        <input type="checkbox" id="recipient-name"> Remember me
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-danger me-2 w-100" data-bs-dismiss="modal">Log In</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Section -->
+    <main>
+        <div id="carouselExampleIndicators" class="carousel slide vh-100" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+                    aria-label="Slide 4"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active vh-100">
+                    <img src="images/hero2.png" class="d-sm-block d-none w-100 h-100" alt="">
+                    <img src="images/heroxs2.png" class="d-block w-100 h-100" alt="">
+                    <div class="carousel-caption d-md-block">
+                        <div class="overlay w-75 mx-auto bg-black bg-opacity-50 border border-light border-opacity-25 p-2 rounded">
+                            <h4 class="fs-4 fs-md-3 text-uppercase">Chevrolet</h4>
+                            <p class="fs-6 fs-md-5">Chevrolet Camaro 2018, Sports car, Red color, Rear-Wheel Drive, Touchscreen Disply.</p>
+                            <button class="btn btn-outline-danger text-white">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item vh-100">
+                    <img src="images/hero1.png" class="d-sm-block d-none w-100 h-100" alt="">
+                    <img src="images/hero1xs.png" class="d-block w-100 h-100" alt="">
+                    <div class="carousel-caption d-md-block">
+                        <div class="w-75 mx-auto bg-black bg-opacity-50 border border-light border-opacity-25 p-2 rounded">
+                            <h5 class="fs-4 fs-md-3 text-uppercase">Mercedes</h5>
+                            <p class="fs-6 fs-md-5">Mercedes Benz E-Class 2019, Black color, Rear-Wheel Drive, Panoramic Sunroof.</p>
+                            <button class="btn btn-outline-danger text-white">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item vh-100">
+                    <img src="images/hero3.png" class="d-sm-block d-none w-100 h-100" alt="...">
+                    <img src="images/hero3xs.png" class="d-block w-100 h-100" alt="">
+                    <div class="carousel-caption d-md-block">
+                        <div class="w-75 mx-auto bg-black bg-opacity-50 border border-light border-opacity-25 p-2 rounded">
+                            <h5 class="fs-4 fs-md-3 text-uppercase">Audi</h5>
+                            <p class="fs-6 fs-md-5">Audi Q7 2019, White color, Quattro All-Wheel Drive, Panoramic Sunroof.</p>
+                            <button class="btn btn-outline-danger text-white">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item vh-100">
+                    <img src="images/hero4.png" class="d-sm-block d-none w-100 h-100" alt="...">
+                    <img src="images/hero4xs.png" class="d-block w-100 h-100" alt="">
+                    <div class="carousel-caption d-md-block">
+                        <div class="w-75 mx-auto bg-black bg-opacity-50 border border-light border-opacity-25 p-2 rounded">
+                            <h5 class="fs-4 fs-md-3 text-uppercase">Range Rover</h5>
+                            <p class="fs-6 fs-md-5">Land Range Rover SUV 2020, Blue color, Family car, Panoramic Sunroof.</p>
+                            <button class="btn btn-outline-danger text-white">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <div class="position-fixed top-50 end-0 translate-middle-y d-flex flex-column gap-3 social-icons" style = "z-index: 66666; width: 40px;">
+            <a href="" class="text-danger"><i class="fa-brands fa-square-facebook fs-1"></i></a>
+            <a href="" class="text-danger"><i class="fa-brands fa-square-twitter fs-1"></i></a>
+            <a href="" class="text-danger"><i class="fa-brands fa-square-whatsapp fs-1"></i></a>
+            <a href="" class="text-danger"><i class="fa-brands fa-square-instagram fs-1"></i></a>
+            <a href="" class="text-danger"><i class="fa-brands fa-linkedin fs-1"></i></a>
+        </div>
+    </main>
+
+    <!-- Accordion section -->
+    <section>
+        <div class="container-fluid p-5">
+            <h2 class="text-black pb-2"><b>Welcome</b></h2>
+            <p class="text-black">Welcome to <b>DriveX</b> - Browse through our collection of top-quality  new and used cars
+                for sale and rental. The best place to find great cars, online orders and free delivery, a little care for
+                your dream vehicle, Explore our premium brands, find sports, family, classic, luxury, modern cars, The list
+                of our features is very large and is updated daily. lt is difficult to imagine modern car without additional equipment</p>
+            <button class="btn btn-danger text-white">Read More</button>
+        </div>
+        <hr>
+        <div class="container-fluid p-5 bg-gradient bg-black" style = "background-color: #e9e9e9;">
+            <h3 class="text-center text-light"><i><b>The Most Popular Cars In Our Website</b></i></h3>
+        </div>
+        <div class="accordion mt-4" id="accordionExample">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button
+                        class="accordion-button collapsed text-black border-bottom border-secondary"
+                        type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true"
+                        aria-controls="collapseOne" style = "background-color: #fafafafd;">
+                        Range Rover
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p class="text-black">Land Range Rover SUV 2020, Blue color, Panoramic Sunroof,
+                            Leather seats, sound system, Digital instrument cluster, All Wheel Drive (AWD),
+                            Leather seats (heated/cooled depending on trim), Apple CarPlay & Android Auto.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button
+                        class="accordion-button collapsed text-black border-bottom border-secondary"
+                        type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false"
+                        aria-controls="collapseTwo" style = "background-color: #fafafafd;">
+                        Mercedes
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p class="text-black">Mercedes Benz E-Class 2019, Black color, Rear-Wheel Drive (RWD), Panoramic Sunroof,
+                            Dual widescreen displays, Dual widescreen displays, Digital instrument cluster, Heated & ventilated seats.  
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                    <button
+                        class="accordion-button collapsed text-black border-bottom border-secondary"
+                        type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false"
+                        aria-controls="collapseThree" style = "background-color: #fafafafd;">
+                        Audi
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <p class="text-black">Audi Q7 2019, White color, Quattro All-Wheel Drive, Panoramic Sunroof,
+                            Automatic Emergency Braking, Virtual Cockpit digital display, Tri-zone automatic climate control,
+                            Adaptive Cruise Control, Leather seats.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+    </section>
+
+    <!-- Translate Section -->
+    <section>
+        <div class="container-fluid p-4 rounded bg-gradient" style = "background-color: #eeeeee;">
+            <h3 class="text-center text-black"><b><i>Translate from Arabic to English</i></b></h3>
+        </div>
+        <div class="container-fluid p-3 rounded" style = "background-color: #fafafafd;">
+            <span class="text-black fs-4"><b>Write And Translate</b></span>
+            <span class="text-danger fs-4 ms-3"><b>Press Here</b></span>
+            <br>
+            <div class="d-flex align-items-center mt-2">
+                <button type="button" class="btn btn-danger btnBadge" data-bs-toggle="modal"
+                    data-bs-target="#MyModal1">
+                    Copy
+                </button>
+                <span class="copied-badge badge rounded-pill bg-black ms-2">Copied!</span>
+            </div>
+            <div class="modal fade" id="MyModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog mt-5">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h1 class="modal-title fs-5 text-danger" id="exampleModalLabel"><i>DriveX</i></h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <p>the message copied</p>
+                        </div>
+                        <div class="modal-footer border-0">
+                            <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <form class="mt-5">
+                <textarea class="w-100 rounded p-2" placeholder="translate:" style="height: 150px;"></textarea>
+            </form>
+        </div>
+        <hr>
+        <div class="container-fluid p-4 rounded" style = "background-color: #eeeeee;">
+            <h3 class="text-center text-black"><b><i>Translate from Arabic to Frensh</i></b></h3>
+        </div>
+        <div class="container-fluid p-3 rounded" style = "background-color: #fafafafd;">
+            <span class="text-black fs-4"><b>Write And Translate</b></span>
+            <span class="text-danger fs-4 ms-3"><b>Press Here</b></span>
+            <br>
+            <div class="d-flex align-items-center mt-2">
+                <button type="button" class="btn btn-danger btnBadge" data-bs-toggle="modal"
+                    data-bs-target="#MyModal1">
+                    Copy
+                </button>
+                <span class="copied-badge badge rounded-pill bg-black ms-2">Copied!</span>
+            </div>
+            <div class="modal fade" id="MyModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog mt-5">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h1 class="modal-title fs-5 text-warning" id="exampleModalLabel"><i>DriveX</i></h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <p>the message copied</p>
+                        </div>
+                        <div class="modal-footer border-0">
+                            <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <form class="mt-5">
+                <textarea class="w-100 rounded p-2" placeholder="translate:" style="height: 150px;"></textarea>
+            </form>
+        </div>
+        <hr>
+        <div class="container-fluid p-4 rounded" style = "background-color: #eeeeee;">
+            <h3 class="text-center text-black"><b><i>Translate from Arabic to German</i></b></h3>
+        </div>
+        <div class="container-fluid p-3 rounded" style = "background-color: #fafafafd;">
+            <span class="text-black fs-4"><b>Write And Translate</b></span>
+            <span class="text-danger fs-4 ms-3"><b>Press Here</b></span>
+            <br>
+            <div class="d-flex align-items-center mt-2">
+                <button type="button" class="btn btn-danger btnBadge" data-bs-toggle="modal"
+                    data-bs-target="#MyModal1">
+                    Copy
+                </button>
+                <span class="copied-badge badge rounded-pill bg-black ms-2">Copied!</span>
+            </div>
+            <div class="modal fade" id="MyModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog mt-5">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h1 class="modal-title fs-5 text-warning" id="exampleModalLabel"><i>DriveX</i></h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <p>the message copied</p>
+                        </div>
+                        <div class="modal-footer border-0">
+                            <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <form class="mt-5">
+                <textarea class="w-100 rounded p-2" placeholder="translate:" style="height: 150px;"></textarea>
+            </form>
+        </div>
+        <hr>
+    </section>
+
+    <!-- Bg Image -->
+    <section>
+        <div class="w-100 bg-img d-lg-block d-none" style="height: 300px;"></div>
+        <div class="w-100 bg-img bg-img-md d-lg-none d-md-block d-none" style="height: 300px;"></div>
+        <div class="w-100 bg-img bg-img-sm d-md-none d-sm-block d-none" style="height: 300px;"></div>
+        <div class="w-100 bg-img bg-img-xs d-sm-none d-block" style="height: 300px;"></div>
+    </section>
+
+    <!-- Popular Cars -->
+    <section>
+        <div class="bg-light py-5">
+            <div class="container-fluid p-4 bg-gradient bg-black rounded mb-4">
+                <h3 class="text-center text-light"><b><i>..Popular Cars in our Website..</i></b></h3>
+            </div>
+            <div class="container my-3">
+                <div class="cards-popular row justify-content-center g-4">
+                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                        <div class="card p-2 mb-3 popular-card" style = "box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                            <img src="images/card1.png" class="card-img-top border-1" style="width: 100%;" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title text-uppercase"><b><i>Honda</i></b></h5>
+                                <div class="d-flex"><a href="#"
+                                        class="btn btn-danger text-white d-inline-block ms-auto px-4">Buy</a></div>
+                                <p class="card-text mt-2">Honda Civic 2018, Gray color, Panoramic Sunroof,
+                                    Includes Adaptive Cruise Control (ACC).
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                        <div class="card p-2 mb-3 popular-card" style = "box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                            <img src="images/card2.png" class="card-img-top border-1" style="width: 100%;" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title text-uppercase"><b><i>Audi</i></b></h5>
+                                <div class="d-flex"><a href="#"
+                                        class="btn btn-danger text-white d-inline-block ms-auto px-4">Buy</a></div>
+                                <p class="card-text mt-2">Audi A5 / S5 Cabriolet (B8 Generation), Sports car, Red color,
+                                    2-Door convertible, Quattro All-Wheel Drive. </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                        <div class="card p-2 mb-3 popular-card" style = "box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                            <img src="images/card3.png" class="card-img-top border-1" style="width: 100%;" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title text-uppercase"><b><i>Range Rover</i></b></h5>
+                                <div class="d-flex"><a href="#"
+                                        class="btn btn-danger text-white d-inline-block ms-auto px-4">Buy</a></div>
+                                <p class="card-text mt-2">Land Range Rover SUV 2020, Blue color, Panoramic Sunroof,
+                                    Leather seats, sound system, Digital instrument cluster</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                        <div class="card p-2 mb-3 popular-card" style = "box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                            <img src="images/card4.png" class="card-img-top border-1" style="width: 100%;" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title text-uppercase"><b><i>Daihastu Xenia</i></b></h5>
+                                <div class="d-flex"><a href="#" class="btn btn-danger text-white d-inline-block ms-auto px-4">Buy</a></div>
+                                <p class="card-text mt-2">Daihastu Xenia, Family car, Brown color, Rear-Wheel Drive, Double blower,
+                                    Dual SRS airbags.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                        <div class="card p-2 mb-3 popular-card" style = "box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                            <img src="images/card5.png" class="card-img-top border-1" style="width: 100%;" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title text-uppercase"><b><i>Audi</i></b></h5>
+                                <div class="d-flex"><a href="#"
+                                        class="btn btn-danger text-white d-inline-block ms-auto px-4">Buy</a></div>
+                                <p class="card-text mt-2">Audi Q7 2019, White color, Quattro All-Wheel Drive, Panoramic Sunroof,
+                                    Automatic Emergency Braking.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                        <div class="card p-2 mb-3 popular-card" style = "box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                            <img src="images/card6.png" class="card-img-top border-1" style="width: 100%;" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title text-uppercase"><b><i>Jeep</i></b></h5>
+                                <div class="d-flex"><a href="#"
+                                        class="btn btn-danger text-white d-inline-block ms-auto px-4">Buy</a></div>
+                                <p class="card-text mt-2">Jeep Grand Cherokee, Family car, Black color, Rear-Wheel Drive,
+                                    Adaptive Cruise Control with Stop. </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                        <div class="card p-2 mb-3 popular-card" style = "box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                            <img src="images/card7.png" class="card-img-top border-1" style="width: 100%;" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title text-uppercase"><b><i>Mercedes</i></b></h5>
+                                <div class="d-flex">
+                                    <a href="#" class="btn btn-danger text-white d-inline-block ms-auto px-4">Buy</a></div>
+                                <p class="card-text mt-2">Mercedes Benz E-Class 2019, Black color, Rear-Wheel Drive, 
+                                    Panoramic Sunroof, Dual widescreen displays</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                        <div class="card p-2 mb-3 popular-card" style = "box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                            <img src="images/card8.png" class="card-img-top border-1" style="width: 100%;" alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title text-uppercase"><b><i>Hyundai</i></b></h5>
+                                <div class="d-flex"><a href="#"
+                                        class="btn btn-danger text-white d-inline-block ms-auto px-4">Buy</a></div>
+                                <p class="card-text mt-2">Hyundai Accent 2017,Family car, Red color, Front-Wheel Drive (FWD),
+                                     Electronic Stability Control (ESC).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bg Image Section -->
+    <section>
+        <div class="w-100 bg-img d-lg-block d-none" style="height: 300px;"></div>
+        <div class="w-100 bg-img bg-img-md d-lg-none d-md-block d-none" style="height: 300px;"></div>
+        <div class="w-100 bg-img bg-img-sm d-md-none d-sm-block d-none" style="height: 300px;"></div>
+        <div class="w-100 bg-img bg-img-xs d-sm-none d-block" style="height: 300px;"></div>
+        <hr>
+    </section>
+
+    <!-- Thanks Section -->
+    <section>
+        <div>
+            <div class="container-fluid p-4 bg-gradient bg-black rounded mb-5">
+                <h3 class="text-center text-light"><b><i>..thanks For..</i></b></h3>
+            </div>
+            <div class="container my-5 pt-lg-4">
+                <div class="row justify-content-center gap-lg-5 pb-lg-5 pb-2">
+                    <div class="col-lg-3 col-md-5 col-sm-6 col-7">
+                        <div class="card text-white custom-card rounded-5 mt-4">
+                            <img src="images/per1.png" class="card-img h-100 rounded-5" alt="...">
+                            <div class="card-img-overlay p-3 rounded-5"
+                                style="background-color: rgba(43, 43, 43, 0.664);">
+                                <h5 class="card-title fs-6"><b><i>All Thanks And Appreciation</i></b></h5>
+                                <p class="card-text mb-3">🕔 June 22, 2023 </p>
+                                <img src="images/per1z.png" class="border border-2 border-white rounded-pill mb-2"
+                                    style="height: 100px; width: 75px" alt="">
+                                <p class="card-text mb-0">Eng.Zaki Hamed</p>
+                                <p class="fst-italic"><small>App Developer</small></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-5 col-sm-6 col-7">
+                        <div class="card text-white custom-card rounded-5 mt-4">
+                            <img src="images/per2.png" class="card-img h-100 rounded-5" alt="...">
+                            <div class="card-img-overlay p-3 rounded-5"
+                                style="background-color: rgba(43, 43, 43, 0.664);">
+                                <h5 class="card-title fs-6"><b><i>All Thanks And Appreciation</i></b></h5>
+                                <p class="card-text mb-3">🕔 May 9, 2025 </p>
+                                <img src="images/per2z.png" class="border border-2 border-white rounded-pill mb-2"
+                                    style="height: 100px; width: 75px" alt="">
+                                <p class="card-text mb-0">Dr.Salma Ahmad</p>
+                                <p class="fst-italic"><small>Doctor</small></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-5 col-sm-6 col-7">
+                        <div class="card text-white custom-card rounded-5 mt-4">
+                            <img src="images/per3.png" class="card-img h-100 rounded-5" alt="...">
+                            <div class="card-img-overlay p-3 rounded-5"
+                                style="background-color: rgba(43, 43, 43, 0.664);">
+                                <h5 class="card-title fs-6"><b><i>All Thanks And Appreciation</i></b></h5>
+                                <p class="card-text mb-3">🕔 April 20, 2024 </p>
+                                <img src="images/per3z.png" class="border border-2 border-white rounded-pill mb-2"
+                                    style="height: 100px; width: 75px" alt="">
+                                <p class="card-text mb-0">Eng.Amgad Fathy</p>
+                                <p class="fst-italic"><small>Web Developer</small></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section>
+        <div class="pb-1">
+            <div class="container-fluid p-4 mb-lg-5 mb-2">
+                <h3 class="text-center text-black"><b><i>..DriveX News..</i></b></h3>
+            </div>
+            <div class="container-md wider-container px-md-3 px-0">
+                <div class="card card-news mb-3 w-100 px-2" style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                    <div class="row g-0 h-100">
+                        <div class="col-md-4 clip-slant order-1 order-md-2 d-none d-md-block">
+                            <div class="special-image special-image1 min-vh-25 h-100"></div>
+                        </div>
+                        <div class="col-md-4 order-1 order-md-2 d-md-none d-block clip-rect">
+                            <div class="special-image special-image1 "></div>
+                        </div>
+                        <div class="col-md-8 d-flex order-2 order-md-1">
+                            <div class="card-body my-auto">
+                                <h3 class="card-title text-danger fs-3"><b><i>Podcast Title</i></b></h3>
+                                <p class="card-text border-bottom d-inline-block border-4 border-danger pb-2"
+                                    style="font-size: 12px;">
+                                    <b>Fri.June 22th 2025</b>
+                                </p>
+                                <p class="card-text fs-6 d-none d-md-block">
+                                    In our showroom, our passion is not limited to satisfaction only, but extends
+                                    to include innovation in every detail of our services.  We are always keen to 
+                                    provide everything new to lovers of distinctive cars, starting with thoughtful 
+                                    prices, all the way to the special offers that we constantly offer so that you 
+                                    can enjoy a unique and unforgettable experience.  Follow our news section to stay 
+                                    up to date with the latest developments, whether new cars, special requests, or the 
+                                    launch of innovative offers to suit all tastes.  Our goal is to share our passion 
+                                    for cars and provide you with an exceptional experience with every purchase.
+                                </p>
+                                <p class="card-text  d-md-none d-block" style="font-size: 13px;">
+                                    In our showroom, our passion is not limited to satisfaction only, but extends
+                                    to include innovation in every detail of our services.  We are always keen to 
+                                    provide everything new to lovers of distinctive cars, starting with thoughtful 
+                                    prices, all the way to the special offers that we constantly offer so that you 
+                                    can enjoy a unique and unforgettable experience.  Follow our news section to stay 
+                                    up to date with the latest developments, whether new cars, special requests, or the 
+                                    launch of innovative offers to suit all tastes.  Our goal is to share our passion 
+                                    for cars and provide you with an exceptional experience with every purchase.
+                                </p>
+                                <a href="#" class="btn btn-danger text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">
+                                    <i class="fa-solid fa-microphone"></i> Podcast</a>
+                                <a href="#" class="btn btn-danger text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">
+                                    <i class="fa-solid fa-clock"></i> 22 mins</a>
+                                <a href="#" class="btn btn-danger text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6">
+                                    <i class="fa-solid fa-play"></i> Play Episode</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card card-news mb-3 w-100 px-2" style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);margin-top: 40px;">
+                    <div class="row g-0 h-100">
+                        <div class="col-md-4  order-1 order-md-1 d-none d-md-block clip-slant2">
+                            <div class="special-image special-image2 min-vh-25 h-100"></div>
+                        </div>
+                        <div class="col-md-4 order-1 order-md-1 d-md-none d-block clip-rect">
+                            <div class="special-image special-image2 "></div>
+                        </div>
+                        <div class="col-md-8 d-flex order-2 order-md-1">
+                            <div class="card-body my-auto">
+                                <h3 class="card-title text-danger fs-3"><b><i>Podcast Title</i></b></h3>
+                                <p class="card-text border-bottom d-inline-block border-4 border-danger pb-2"
+                                    style="font-size: 12px;">
+                                    <b>Sat.May 23th 2022</b>
+                                </p>
+                                <p class="card-text fs-6 d-none d-md-block">
+                                    In our showroom, our passion is not limited to satisfaction only, but extends
+                                    to include innovation in every detail of our services.  We are always keen to 
+                                    provide everything new to lovers of distinctive cars, starting with thoughtful 
+                                    prices, all the way to the special offers that we constantly offer so that you 
+                                    can enjoy a unique and unforgettable experience.  Follow our news section to stay 
+                                    up to date with the latest developments, whether new cars, special requests, or the 
+                                    launch of innovative offers to suit all tastes.  Our goal is to share our passion 
+                                    for cars and provide you with an exceptional experience with every purchase.
+                                </p>
+                                <p class="card-text d-md-none d-block" style="font-size: 13px;">
+                                    In our showroom, our passion is not limited to satisfaction only, but extends
+                                    to include innovation in every detail of our services.  We are always keen to 
+                                    provide everything new to lovers of distinctive cars, starting with thoughtful 
+                                    prices, all the way to the special offers that we constantly offer so that you 
+                                    can enjoy a unique and unforgettable experience.  Follow our news section to stay 
+                                    up to date with the latest developments, whether new cars, special requests, or the 
+                                    launch of innovative offers to suit all tastes.  Our goal is to share our passion 
+                                    for cars and provide you with an exceptional experience with every purchase.
+                                </p>
+                                <a href="#" class="btn btn-danger text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">
+                                    <i class="fa-solid fa-microphone"></i> Podcast</a>
+                                <a href="#" class="btn btn-danger text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">
+                                    <i class="fa-solid fa-clock"></i> 50 mins</a>
+                                <a href="#" class="btn btn-danger text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6">
+                                    <i class="fa-solid fa-play"></i> Play Episode</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card card-news mb-3 w-100 px-2" style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);margin-top: 40px;">
+                    <div class="row g-0 h-100">
+                        <div class="col-md-4 clip-slant order-1 order-md-2 d-none d-md-block">
+                            <div class="special-image special-image3 min-vh-25 h-100"></div>
+                        </div>
+                        <div class="col-md-4 order-1 order-md-2 d-md-none d-block clip-rect">
+                            <div class="special-image special-image3 "></div>
+                        </div>
+                        <div class="col-md-8 d-flex order-2 order-md-1">
+                            <div class="card-body my-auto">
+                                <h3 class="card-title text-danger fs-3"><b><i>Podcast Title</i></b></h3>
+                                <p class="card-text border-bottom d-inline-block border-4 border-danger pb-2"
+                                    style="font-size: 12px;">
+                                    <b>Mon.Apr 10th 2022</b>
+                                </p>
+                                <p class="card-text fs-6 d-none d-md-block">
+                                    In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include
+                                    Innovation
+                                    And Renewal In
+                                    Every Detail Of Our
+                                    Dishes And Services. We Are Always Keen To Provide Everything New For Lovers Of
+                                    Distinctive Taste,
+                                    From Seasonal Dishes
+                                    Made With The Finest Fresh Ingredients, To The Special Offers We Constantly Prepare
+                                    For
+                                    You To Enjoy
+                                    A Unique And
+                                    Unforgettable Experience. Follow Our News Section To Stay Up-To-Date On The Latest
+                                    Updates, Whether
+                                    It’s New Recipes,
+                                    Special Events, Or Innovative Product Launches That Suit All Tastes. We Are Here To
+                                    Share Our
+                                    Passion For Food And
+                                    Provide You With An Exceptional Experience With Every Visit And Every Dish.
+                                </p>
+                                <p class="card-text  d-md-none d-block" style="font-size: 13px;">
+                                    In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include
+                                    Innovation
+                                    And Renewal In
+                                    Every Detail Of
+                                    Our
+                                    Dishes And Services. We Are Always Keen To Provide Everything New For Lovers Of
+                                    Distinctive Taste,
+                                    From Seasonal
+                                    Dishes
+                                    Made With The Finest Fresh Ingredients, To The Special Offers We Constantly Prepare
+                                    For
+                                    You To Enjoy
+                                    A Unique And
+                                    Unforgettable Experience. Follow Our News Section To Stay Up-To-Date On The Latest
+                                    Updates, Whether
+                                    It’s New Recipes,
+                                    Special Events, Or Innovative Product Launches That Suit All Tastes. We Are Here To
+                                    Share Our
+                                    Passion For Food And
+                                    Provide You With An Exceptional Experience With Every Visit And Every Dish.
+                                </p>
+                                <a href="#"
+                                    class="btn btn-danger text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6"><i
+                                        class="fa-solid fa-microphone"></i> Podcast</a>
+                                <a href="#"
+                                    class="btn btn-danger text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6"><i
+                                        class="fa-solid fa-clock"></i> 25 mins</a>
+                                <a href="#"
+                                    class="btn btn-danger text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6"><i
+                                        class="fa-solid fa-play"></i> Play Episode</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card card-news mb-3 w-100 px-2" style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);margin-top: 40px;">
+                    <div class="row g-0 h-100">
+                        <div class="col-md-4  order-1 order-md-1 d-none d-md-block clip-slant2">
+                            <div class="special-image special-image4 min-vh-25 h-100"></div>
+                        </div>
+                        <div class="col-md-4 order-1 order-md-1 d-md-none d-block clip-rect">
+                            <div class="special-image special-image4 "></div>
+                        </div>
+                        <div class="col-md-8 d-flex order-2 order-md-1">
+                            <div class="card-body my-auto">
+                                <h3 class="card-title text-danger fs-3"><b><i>Podcast Title</i></b></h3>
+                                <p class="card-text border-bottom d-inline-block border-4 border-danger pb-2"
+                                    style="font-size: 12px;">
+                                    <b>Sun.July 4th 2025</b>
+                                </p>
+                                <p class="card-text fs-6 d-none d-md-block">
+                                    In our showroom, our passion is not limited to satisfaction only, but extends
+                                    to include innovation in every detail of our services.  We are always keen to 
+                                    provide everything new to lovers of distinctive cars, starting with thoughtful 
+                                    prices, all the way to the special offers that we constantly offer so that you 
+                                    can enjoy a unique and unforgettable experience.  Follow our news section to stay 
+                                    up to date with the latest developments, whether new cars, special requests, or the 
+                                    launch of innovative offers to suit all tastes.  Our goal is to share our passion 
+                                    for cars and provide you with an exceptional experience with every purchase.
+                                </p>
+                                <p class="card-text d-md-none d-block" style="font-size: 13px;">
+                                    In our showroom, our passion is not limited to satisfaction only, but extends
+                                    to include innovation in every detail of our services.  We are always keen to 
+                                    provide everything new to lovers of distinctive cars, starting with thoughtful 
+                                    prices, all the way to the special offers that we constantly offer so that you 
+                                    can enjoy a unique and unforgettable experience.  Follow our news section to stay 
+                                    up to date with the latest developments, whether new cars, special requests, or the 
+                                    launch of innovative offers to suit all tastes.  Our goal is to share our passion 
+                                    for cars and provide you with an exceptional experience with every purchase.
+                                </p>
+                                <a href="#" class="btn btn-danger text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">
+                                    <i class="fa-solid fa-microphone"></i> Podcast</a>
+                                <a href="#" class="btn btn-danger text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">
+                                    <i class="fa-solid fa-clock"></i> 45 mins</a>
+                                <a href="#" class="btn btn-danger text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6">
+                                    <i class="fa-solid fa-play"></i> Play Episode</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Icons Section -->
+    <section>
+        <div class="container my-5 py-4 w-75">
+            <div class="row justify-content-center align-items-center">
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 d-flex justify-content-center">
+                    <div class="card card-icons border-secondary d-flex flex-column align-items-center"
+                        style="width: 180px; box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                        <div class="card-body">
+                            <h4 class="card-title fs-6 text-black"><b><i>Subscribe Now</i></b></h4>
+                            <img src="images/whatsapp.png" class="d-block mx-auto my-4" alt="" style="width: 75px;">
+                            <a href="https://web.whatsapp.com/" target="_blank" class="d-block text-center text-danger">Go To Link</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 d-flex justify-content-center">
+                    <div class="card card-icons border-secondary d-flex flex-column align-items-center"
+                        style="width: 180px; box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                        <div class="card-body">
+                            <h4 class="card-title fs-6 text-black"><b><i>Subscribe Now</i></b></h4>
+                            <img src="images/insta.png" class="d-block mx-auto my-4" alt="" style="width: 80px;">
+                            <a href="https://www.instagram.com/" target="_blank" class="d-block text-center text-danger">Go To Link</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 d-flex justify-content-center">
+                    <div class="card card-icons border-secondary d-flex flex-column align-items-center"
+                        style="width: 180px; box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                        <div class="card-body">
+                            <h4 class="card-title fs-6 text-black"><b><i>Subscribe Now</i></b></h4>
+                            <img src="images/linked.png" class="d-block mx-auto my-4" alt="" style="width: 80px;">
+                            <a href="https://www.linkedin.com/" target="_blank" class="d-block text-center text-danger">Go To Link</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4 d-flex justify-content-center">
+                    <div class="card card-icons border-secondary d-flex flex-column align-items-center"
+                        style="width: 180px; box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                        <div class="card-body">
+                            <h4 class="card-title fs-6 text-black"><b><i>Subscribe Now</i></b></h4>
+                            <img src="images/twiter.png" class="d-block mx-auto my-4" alt="" style="width: 80px;">
+                            <a href="https://www.twitter.com/" target="_blank" class="d-block text-center text-danger">Go To Link</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container-fluid bg-black py-4">
+            <hr style="border-color:#939596;">
+            <div class="container py-3 d-none d-sm-block">
+                <div class="row text-center align-items-center mb-2">
+                    <div class="col-sm-4">
+                        <img src="images/footer.png" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style="margin-top:10px;">
+                            <b><i class="text-light opacity-75">Good Company</i></b>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <img src="images/footer.png" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style="margin-top:10px;">
+                            <b><i class="text-light opacity-75">Important Links</i></b>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <img src="images/footer.png" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style="margin-top:10px;">
+                            <b><i class="text-light opacity-75">Vision</i></b>
+                        </div>
+                    </div>
+                </div>
+                <hr style="border-color:#939596; margin: 8px 0;">
+                <div class="row text-center mt-2">
+                    <div class="col-sm-4">
+                        <p style="margin:2px 0;" class=" text-light opacity-75">Tel: 000-000-000</p>
+                        <p style="margin:2px 0;" class=" text-light opacity-75">Address: EGYPT</p>
+                        <p style="margin:2px 0;" class=" text-light opacity-75">Fax: 000-000-000</p>
+                    </div>
+                    <div class="col-sm-4">
+                        <p style="margin:2px 0;" class=" text-light opacity-75">Visit Us</p>
+                        <p style="margin:2px 0;" class=" text-light opacity-75">Take A Look</p>
+                        <p style="margin:2px 0;" class=" text-light opacity-75">Your Health Is More Important</p>
+                    </div>
+                    <div class="col-sm-4">
+                        <p style="margin:2px 0;" class=" text-light opacity-75">Services For All</p>
+                        <p style="margin:2px 0;" class=" text-light opacity-75">Provide Best Services</p>
+                        <p style="margin:2px 0;" class=" text-light opacity-75">You Will Be Better Than Before</p>
+                    </div>
+                </div>
+            </div>
+            <div class="container py-4 d-block d-sm-none">
+                <div class="row text-center mb-3">
+                    <div class="col-12">
+                        <img src="images/footer.png" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style=" margin-top:10px;">
+                            <b><i class="text-light opacity-75">Good Company</i></b>
+                        </div>
+                        <p class="text-light opacity-75" style=" margin-top:8px;">Tel: 000-000-000</p>
+                        <p class="text-light opacity-75">Address: EGYPT</p>
+                        <p class="text-light opacity-75">Fax: 000-000-000</p>
+                        <hr style="border-color:#5a6670;">
+                    </div>
+                </div>
+                <div class="row text-center mb-3">
+                    <div class="col-12">
+                        <img src="images/footer.png" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style=" margin-top:10px;">
+                            <b><i class="text-light opacity-75">Important Links</i></b>
+                        </div>
+                        <p class="text-light opacity-75" style=" margin-top:8px;">Visit Us</p>
+                        <p class="text-light opacity-75">Take A Look</p>
+                        <p class="text-light opacity-75">Your Trust Is More Important</p>
+                        <hr style="border-color:#5a6670;">
+                    </div>
+                </div>
+                <div class="row text-center mb-3">
+                    <div class="col-12">
+                        <img src="images/footer.png" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style=" margin-top:10px;">
+                            <b><i class="text-light opacity-75">Vision</i></b>
+                        </div>
+                        <p class="text-light opacity-75" style=" margin-top:8px;" class="text-info">Services For All</p>
+                        <p class="text-light opacity-75">Provide Best Services</p>
+                        <p class="text-light opacity-75">You Will Be Better Than Before</p>
+                    </div>
+                </div>
+            </div>
+            <hr style="margin:10px 0;">
+            <h5 class="text-center text-danger" style="margin: 0;">
+                <b>© 2026 DriveX Website. All Rights Reserved. Designed By Eng/ Sara Meree</b>
+            </h5>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous">
+    </script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
